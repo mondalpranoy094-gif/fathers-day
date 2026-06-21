@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Papa — From Joy &amp; Jia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Albert+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- grain overlay -->
+<div class="grain"></div>
+
+<!-- music player -->
+<audio id="bgAudio" src="audio/papa-meri-jaan.mp3" loop preload="auto"></audio>
+<button class="music" id="musicToggle" aria-label="Play music" aria-pressed="false">
+  <span class="music__disc">
+    <span class="music__hole"></span>
+  </span>
+  <span class="music__label">
+    <span class="music__title">Papa Meri Jaan</span>
+    <span class="music__state" id="musicState">tap to play</span>
+  </span>
+  <span class="music__bars" aria-hidden="true">
+    <i></i><i></i><i></i>
+  </span>
+</button>
+
+<!-- floating nav dots -->
+<nav class="dots" aria-hidden="true">
+  <span class="dot" data-target="hero"></span>
+  <span class="dot" data-target="album"></span>
+  <span class="dot" data-target="letter"></span>
+  <span class="dot" data-target="note"></span>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="hero__bg">
+    <img src="images/photo8.jpeg" alt="Papa with Joy and Jia, birthday celebration" class="hero__img">
+    <div class="hero__scrim"></div>
+  </div>
+
+  <div class="hero__content">
+    <p class="eyebrow">June 21st &middot; Father's&nbsp;Day</p>
+    <h1 class="hero__title">
+      <span class="line">Happy</span>
+      <span class="line line--accent">Father's&nbsp;Day,</span>
+      <span class="line">Papa.</span>
+    </h1>
+    <p class="hero__sub">From the two people lucky enough to call you Papa —<br>Joy &amp; Jia</p>
+    <button class="scroll-cue" id="scrollCue" aria-label="Scroll to see more">
+      <span>open the album</span>
+      <svg width="18" height="26" viewBox="0 0 18 26" fill="none"><path d="M9 1V25M9 25L1 17M9 25L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ===================== ALBUM ===================== -->
+<section class="album" id="album">
+  <header class="album__head reveal">
+    <p class="eyebrow eyebrow--dark">A few of our favourites</p>
+    <h2 class="album__title">Moments worth<br>keeping.</h2>
+  </header>
+
+  <div class="strip">
+
+    <figure class="polaroid reveal" data-rotate="-3" style="--delay:0">
+      <div class="polaroid__photo">
+        <img src="images/photo3.jpg" alt="Papa, Joy and Jia after picking up the new car">
+      </div>
+      
+      <span class="pin"></span>
+    </figure>
+
+    <figure class="polaroid reveal" data-rotate="2.5" style="--delay:1">
+      <div class="polaroid__photo">
+        <img src="images/photo10.jpeg" alt="Papa and Joy posing in front of the new Kia">
+      </div>
+      
+      <span class="pin"></span>
+    </figure>
+
+    <figure class="polaroid reveal" data-rotate="-1.5" style="--delay:2">
+      <div class="polaroid__photo">
+        <img src="images/photo1.jpg" alt="Papa with Joy and Jia at Food Junction">
+      </div>
+      <span class="pin"></span>
+    </figure>
+
+    <figure class="polaroid reveal" data-rotate="3" style="--delay:3">
+      <div class="polaroid__photo">
+        <img src="images/photo2.jpg" alt="Papa, Joy and Jia at the birthday celebration">
+      </div>
+      
+      <span class="pin"></span>
+    </figure>
+
+  </div>
+</section>
+
+
+<!-- ===================== LETTER ===================== -->
+<section class="letter" id="letter">
+  <div class="letter__bg">
+    <img src="images/photo9.jpeg" alt="" aria-hidden="true">
+  </div>
+  <div class="letter__inner reveal">
+    <p class="eyebrow">Dear Papa,</p>
+    <!-- ...rest stays the same... -->
+
+    <p class="letter__p">
+      
+      Thank you papa for every thing you have given us, you're the strongest person i know and the best dad in the world. I am sorry for everything and i will make you proud one day.
+    </p>
+    <p class="letter__p">
+      Thank you for listening to me and understanding me, for being patient with me and for always being there for me. I love you papa.
+    </p>
+    
+    <p class="letter__sign">With everything we've got,<br><span>Joy &amp; Jia</span></p>
+  </div>
+</section>
+
+<!-- ===================== NOTE / FOOTER ===================== -->
+<section class="note" id="note">
+  <div class="note__card reveal">
+    <p class="note__kicker">Press play, Papa</p>
+    <h3 class="note__title">We love you. Today and every day.</h3>
+    <div class="note__hearts" aria-hidden="true">
+      <span>♥</span><span>♥</span><span>♥</span>
+    </div>
+    <p class="note__from">— Joy &amp; Jia</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
